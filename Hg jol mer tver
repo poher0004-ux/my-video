@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Autoplay with Sound</title>
+    <style>
+        body { margin: 0; background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; color: white; }
+        video { width: 90%; max-width: 600px; border-radius: 10px; }
+        button { margin-top: 20px; padding: 10px 20px; font-size: 16px; cursor: pointer; background: #ff0000; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <video id="myVideo" autoplay muted loop playsinline>
+        <source src="1000496392.mp4" type="video/mp4">
+    </video>
+
+    <button onclick="enableSound()">ចុចទីនេះដើម្បីបើកសំឡេង</button>
+
+    <script>
+        function enableSound() {
+            var video = document.getElementById("myVideo");
+            video.muted = false; // បើកសំឡេង
+            video.play();
+        }
+    </script>
+
+</body>
+</html>
